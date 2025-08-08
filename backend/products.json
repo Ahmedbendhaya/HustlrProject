@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Running Shoes",
+    "price": 80,
+    "category": "Sportswear",
+    "description": "Lightweight and durable running shoes",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Wireless Headphones",
+    "price": 120,
+    "category": "Electronics",
+    "description": "Noise-cancelling over-ear headphones",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "name": "Yoga Mat",
+    "price": 30,
+    "category": "Fitness",
+    "description": "Eco-friendly non-slip mat",
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 200,
+    "category": "Electronics",
+    "description": "Fitness tracking and notifications",
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "name": "Running Shorts",
+    "price": 25,
+    "category": "Sportswear",
+    "description": "Breathable shorts for gym",
+    "rating": 4.0
+  }
+]
